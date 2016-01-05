@@ -1,17 +1,12 @@
+<hr>
 
+If you intend to only operate some power sockets you should take a look at [this HowTo](HowTo_OperateLowCostOutlets).
 
-&lt;hr&gt;
-
-
-If you intend to only operate some power sockets you should take a look at [this HowTo](http://code.google.com/p/rc-switch/wiki/HowTo_OperateLowCostOutlets).
-
-
-&lt;hr&gt;
-
+<hr>
 
 
 # Wiring #
-![http://rc-switch.googlecode.com/svn/wiki_images/wiring_transmitter.png](http://rc-switch.googlecode.com/svn/wiki_images/wiring_transmitter.png)
+![images/wiring_transmitter.png](images/wiring_transmitter.png)
 
 (You can also use any other I/O Pin of your Arduino instead of Pin #10)
 # Transmission methods #

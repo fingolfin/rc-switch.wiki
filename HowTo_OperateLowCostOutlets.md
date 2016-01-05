@@ -4,9 +4,9 @@ There are generally three common kinds of outlet switches. The first one is conf
 
 ## Type A: 10 pole DIP switches ##
 
-![http://rc-switch.googlecode.com/svn/wiki_images/typeA.png](http://rc-switch.googlecode.com/svn/wiki_images/typeA.png)
+![images/typeA.png](images/typeA.png)
 
-RCSwitch::switchOn("11001", "01000");
+    RCSwitch::switchOn("11001", "01000");
 
 The first parameter represents the setting of the first 5 DIP switches. In this example it's ON-ON-OFF-OFF-ON.
 
@@ -42,41 +42,42 @@ void loop() {
 
 ## Type B: Two rotary/sliding switches ##
 
-<img src='http://i9.instantgallery.de/s/su/sui/b0d5c19446819.png' alt='' border='0'>
+![images/typeB.png](images/typeB.png)
 
-RCSwitch::switchOn(4, 2);<br>
-<br>
-The first parameter represents the setting of the first rotary switch. In this example it's switched to "4" or "D" or "IV".<br>
-<br>
-The second parameter represents the setting of the second rotary switch. In this example it's switched to "2" or "B" or "II".<br>
-<br>
-<pre><code>#include &lt;RCSwitch.h&gt;<br>
-<br>
-RCSwitch mySwitch = RCSwitch();<br>
-<br>
-void setup() {<br>
-<br>
-  // Transmitter is connected to Arduino Pin #10  <br>
-  mySwitch.enableTransmit(10);<br>
-  <br>
-}<br>
-<br>
-void loop() {<br>
-<br>
-  mySwitch.switchOn(4, 2);<br>
-<br>
-  // Wait a second<br>
-  delay(1000);<br>
-  <br>
-  // Switch off<br>
-  mySwitch.switchOff(4, 2);<br>
-  <br>
-  // Wait another second<br>
-  delay(1000);<br>
-  <br>
-}<br>
-</code></pre>
+    RCSwitch::switchOn(4, 2);
 
-<h2>Type C: Intertechno</h2>
+The first parameter represents the setting of the first rotary switch. In this example it's switched to "4" or "D" or "IV".
 
-RCSwitch::switchOn('a', 1, 2);
+The second parameter represents the setting of the second rotary switch. In this example it's switched to "2" or "B" or "II".
+
+```
+#include <RCSwitch.h>
+
+RCSwitch mySwitch = RCSwitch();
+
+void setup() {
+
+  // Transmitter is connected to Arduino Pin #10  
+  mySwitch.enableTransmit(10);
+  
+}
+
+void loop() {
+
+  mySwitch.switchOn(4, 2);
+
+  // Wait a second
+  delay(1000);
+  
+  // Switch off
+  mySwitch.switchOff(4, 2);
+  
+  // Wait another second
+  delay(1000);
+  
+}
+```
+
+## Type C: Intertechno
+
+    RCSwitch::switchOn('a', 1, 2);

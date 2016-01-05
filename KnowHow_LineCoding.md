@@ -21,12 +21,10 @@
 
   * at least 3 times: 12 Tri-state (==24 Two-state) data bits + Sync Bit
 
-![http://rc-switch.googlecode.com/svn/wiki_images/linecode_tristate.png](http://rc-switch.googlecode.com/svn/wiki_images/linecode_tristate.png)
+![images/linecode_tristate.png](images/linecode_tristate.png)
 
 
-
-&lt;hr&gt;
-
+<hr>
 
 
 # EV1527, RT1527, FP1527 or HS1527 #
@@ -49,4 +47,4 @@
 
   * at least 3 times: Sync Bit + 24 Two-state data bits
 
-![http://rc-switch.googlecode.com/svn/wiki_images/linecode_twostate.png](http://rc-switch.googlecode.com/svn/wiki_images/linecode_twostate.png)
+![images/linecode_twostate.png](images/linecode_twostate.png)
