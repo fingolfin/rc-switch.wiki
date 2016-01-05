@@ -5,15 +5,16 @@ If you intend to only operate some power sockets you should take a look at [this
 <hr>
 
 
-# Wiring #
+# Wiring
 ![images/wiring_transmitter.png](images/wiring_transmitter.png)
 
 (You can also use any other I/O Pin of your Arduino instead of Pin #10)
-# Transmission methods #
+
+# Transmission methods
 
 There are three methods to send raw codes:
 
-## Binary string ##
+## Binary string
 
 **send(string binaryCode)**
 
@@ -34,7 +35,7 @@ void loop() {
 }
 ```
 
-## Decimal value ##
+## Decimal value
 
 **send(int decimalCode, int bitLength)**
 
@@ -55,7 +56,7 @@ void loop() {
 }
 ```
 
-## Tri-state string ##
+## Tri-state string
 
 **sendTriState(string triStateCode)**
 

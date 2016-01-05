@@ -1,16 +1,15 @@
-# Other projects using the rc-switch libary #
+# Other projects using the rc-switch libary
 
-## funkcontrol-over-net ##
-Full configurable plug+play webserver and webinterface to control power sockets running on a Arduino Uno or Arduino Ethernet. [Link](http://code.google.com/p/funkcontrol-over-net/)
+* [funkcontrol-over-net](http://code.google.com/p/funkcontrol-over-net/):
+Full configurable plug+play webserver and webinterface to control power sockets running on a Arduino Uno or Arduino Ethernet. 
 
-## homecontrol4.me ##
-Control your devices with a Smartphone App [Link](http://www.homecontrol4.me/)
+* [homecontrol4.me](http://www.homecontrol4.me/):
+Control your devices with a Smartphone App
 
-## OpenplacOS ##
-Openplacos is an open source project for home automation, aquariophily and indoor gardens that runs on Linux. [Link](http://openplacos.tuxfamily.org/)
+* [OpenplacOS](http://openplacos.tuxfamily.org/):
+Openplacos is an open source project for home automation, aquariophily and indoor gardens that runs on Linux. 
 
-## OpenPyro ##
-OpenPyro system takes transient place between massive professional systems for pyromusical shows and the various low-cost amateur fireworks systems. [Link](http://blog.openpyro.com/)
+* [OpenPyro](http://blog.openpyro.com/):
+OpenPyro system takes transient place between massive professional systems for pyromusical shows and the various low-cost amateur fireworks systems. 
 
-## APDuino ##
-[Link](http://apduino.org)
+* [APDuino](http://apduino.org)

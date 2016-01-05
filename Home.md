@@ -1,4 +1,4 @@
-# Info #
+# Info
 **Send RC codes**
 
 Use your Arduino to operate remote radio controlled devices. This will most likely work with all popular low cost power outlet sockets.

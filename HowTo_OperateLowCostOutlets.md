@@ -1,8 +1,8 @@
-# What kind of switch #
+# What kind of switch
 
 There are generally three common kinds of outlet switches. The first one is configured with a 10 pole DIP switch the other one is configured with two rotary (or sliding) switches with four setting possibilities each.
 
-## Type A: 10 pole DIP switches ##
+## Type A: 10 pole DIP switches
 
 ![images/typeA.png](images/typeA.png)
 
@@ -40,7 +40,7 @@ void loop() {
 }
 ```
 
-## Type B: Two rotary/sliding switches ##
+## Type B: Two rotary/sliding switches
 
 ![images/typeB.png](images/typeB.png)
 

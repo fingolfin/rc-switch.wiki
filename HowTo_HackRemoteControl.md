@@ -1,4 +1,4 @@
-# Modification #
+# Modification
 
 Open your remote control to take a look inside of it. There should be a encoder chip inside which is labeled with SC5262, HX2262 or PT2262. This chip generates a specific bit stream and sends it out to the transmitter part of the remote control through its DOUT (digital out) pin. What we want to do is to connect a Arduino instead of the built in encoder chip to the transmitter part.
 
