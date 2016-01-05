@@ -19,7 +19,7 @@ There are three methods to send raw codes:
 
 Sends the binary string.
 
-```
+```C
 #include <RCSwitch.h>
 
 RCSwitch mySwitch = RCSwitch();
@@ -40,7 +40,7 @@ void loop() {
 
 Same as the first one but using the decimal value. The bit length is needed to zero-fill the binary code.
 
-```
+```C
 #include <RCSwitch.h>
 
 RCSwitch mySwitch = RCSwitch();
@@ -62,7 +62,7 @@ void loop() {
 Tri-state codes are according to the data sheets of some encoding chips. Take a look at [this blogpost](http://sui77.wordpress.com/2011/04/12/163/) if you are interested in details.
 
 
-```
+```C
 #include <RCSwitch.h>
 
 RCSwitch mySwitch = RCSwitch();

@@ -12,7 +12,7 @@ The first parameter represents the setting of the first 5 DIP switches. In this 
 
 The second parameter represents the setting of the last 5 DIP switches.  In this example the last 5 DIP switches are OFF-ON-OFF-OFF-OFF.
 
-```
+```C
 #include <RCSwitch.h>
 
 RCSwitch mySwitch = RCSwitch();
@@ -50,7 +50,7 @@ The first parameter represents the setting of the first rotary switch. In this e
 
 The second parameter represents the setting of the second rotary switch. In this example it's switched to "2" or "B" or "II".
 
-```
+```C
 #include <RCSwitch.h>
 
 RCSwitch mySwitch = RCSwitch();
