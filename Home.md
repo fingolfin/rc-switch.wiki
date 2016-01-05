@@ -10,7 +10,3 @@ All you need is a Arduino, a 315/433MHz AM transmitter (find out [where to get o
 Find out what codes your remote is sending. Use your remote to control your Arduino.
 
 All you need is a Arduino, a 315/433MHz AM receiver (altough there is no instruction yet, yes it is possible to hack an existing device) and a remote hand set.
-
-<h1> >> <a href='http://code.google.com/p/rc-switch/downloads/list?can=3&q='>Download</a> << </h1>
-
-
